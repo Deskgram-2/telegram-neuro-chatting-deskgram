@@ -49,6 +49,8 @@
 4. Подключите AI и параметры генерации.
 5. Выберите аккаунты и запустите задачу.
 
+Для проверки в своей группе дайте модели время занятия и спросите, когда выйдет запись. Если даты в инструкции нет, проверьте, не придумала ли её модель. [Пример настройки и стоимость нейрочаттинга](https://deskgram2.com/modules/neuro-chatting?utm_source=github.com&utm_medium=referral&utm_campaign=dg2_modules&utm_content=neuro_chatting_ru).
+
 ## Что обычно усиливает этот сценарий
 
 - [Нейрокомментинг](https://github.com/Deskgram-2/telegram-neuro-commenting-deskgram), если рядом идет AI-активность в комментариях и обсуждениях;
